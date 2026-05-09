@@ -1,0 +1,32 @@
+package com.example.flowervision.domain
+
+data class FlowerSpecieDetails(
+    val id: Int = -1,
+    val commonName: String = "",
+    val scientificName: String = "",
+    val defaultPicture: String = "",
+    val family: String = "",
+    val genus: String = "",
+    val status: String = "",
+    val medicinal: Boolean? = null,
+    val edible: Boolean? = null,
+    val poisonousToHuman: Boolean? = null,
+    val poisonousToPets: Boolean? = null,
+    val maintenance: String = "",
+    val indoorFlower: Boolean? = null,
+    val thornyFlower: Boolean? = null,
+    val invasiveFlower: Boolean? = null,
+    val minDimension: Double? = null,
+    val maxDimension: Double? = null,
+    val droughtTolerant: Boolean? = null,
+    val saltTolerant: Boolean? = null,
+    val growthHabit: String = "",
+    val growthRate: String = "",
+    val floweringSeason: String = "",
+    val propagation: String = "",
+    val hardinessMapUrl: String = "",
+    val origin: String = "",
+    val distributions: List<Distribution> = emptyList(),
+    val description: String = "",
+    val synonyms: String = ""
+)

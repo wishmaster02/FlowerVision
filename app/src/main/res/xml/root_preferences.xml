@@ -1,0 +1,30 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/preferences">
+
+        <SwitchPreferenceCompat
+            app:key="dark"
+            app:title="@string/dark_mode" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/privacy_policy">
+
+        <PreferenceScreen
+            app:key="terms"
+            app:title="@string/overview" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/recognition">
+
+        <SwitchPreferenceCompat
+            android:summaryOff="@string/use_precies_mode_description"
+            android:summaryOn="@string/use_precies_mode_on"
+            android:title="@string/use_precise_mode"
+            app:key="precise_mode" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

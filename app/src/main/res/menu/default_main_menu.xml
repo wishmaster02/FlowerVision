@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/camera_graph"
+        android:icon="@drawable/ic_image_search_dark"
+        android:title="@string/recognition" />
+    <item
+        android:id="@+id/search_graph"
+        android:icon="@drawable/ic_search"
+        android:title="@string/search" />
+    <item
+        android:id="@+id/compareFragment"
+        android:icon="@drawable/ic_compare_dark"
+        android:title="@string/compare" />
+    <item
+        android:id="@+id/profile_graph"
+        android:icon="@drawable/ic_person"
+        android:title="@string/nav_item_profile" />
+</menu>

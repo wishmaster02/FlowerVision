@@ -1,0 +1,209 @@
+<resources>
+    <string name="app_name">Flower Vision</string>
+    <string name="take_photo">Fotó</string>
+
+    <string name="nav_item_home">Kezdőlap</string>
+    <string name="nav_item_camera">Kamera</string>
+    <string name="nav_item_pictures">Képek</string>
+    <string name="nav_item_search">Keresés</string>
+    <string name="nav_item_profile">Profil</string>
+    <string name="nav_item_delete">Törlés</string>
+    <string name="nav_item_info">Információ</string>
+    <string name="nav_item_share">Megosztás</string>
+
+    <string name="card_view_category_image_description">Ketegória kép</string>
+
+    <string name="card_view_large_family">Család</string>
+    <string name="card_view_large_genus">Nemzetség</string>
+
+    <string name="card_view_image">Növény kép</string>
+    <string name="family">Család</string>
+    <string name="genus">Nemzetség</string>
+    <string name="status">Állapot</string>
+
+    <string name="card_view_medium_image_content">Növényfaj kép</string>
+    <string name="card_view_medium_family">Család</string>
+
+    <string name="btn_close">Bezárás</string>
+
+    <string name="overview">Áttekintés</string>
+    <string name="maintenance">Karbantartás</string>
+    <string name="indoor_flower">Beltéri</string>
+    <string name="thorny">Tüskés</string>
+    <string name="invasive">Invazív</string>
+    <string name="min_dimension">Minimum kiterjedés</string>
+    <string name="max_dimension">Maximum kiterjedés</string>
+
+    <string name="drought_tolerant">Szárazságtűrő</string>
+    <string name="salt_tolerant">Sótűrő</string>
+
+    <string name="growth_habit">Növekedési szokás</string>
+    <string name="growth_rate">Növekedési ráta</string>
+
+    <string name="flowering_season">Virágzási időszak</string>
+    <string name="propagation">Szaporítás</string>
+
+    <string name="plant_care">Növénygondozás</string>
+    <string name="care_guide">Gondozás</string>
+    <string name="relatives">Rokonok</string>
+
+    <string name="care_level">Gondozás szintje</string>
+    <string name="sunlight">Napfény</string>
+
+    <string name="watering_level">Öntözés szintje</string>
+    <string name="watering_period">Öntözés gyakorisága</string>
+
+    <string name="soil_type">Talaj textúrája</string>
+    <string name="soil_ph">Talaj Ph értéke</string>
+
+    <string name="soil_nutriments_score">Tápanyagtartalom szintje</string>
+    <string name="soil_salinity_score">Sótartalom szintje</string>
+
+    <string name="pest_susceptibility">Kártevő érzékenység</string>
+    <string name="attracts">Vonzza</string>
+
+    <string name="pruning_month">Metszési hónapok</string>
+    <string name="pruning_count">Metszések száma</string>
+
+    <string name="capture">Capture</string>
+
+    <string name="compare_flowers">Növények Összehasonlítása</string>
+    <string name="compare_flowers_description">Hasonlítsa össze kedvenc növényei tulajdonságait gyorsan és könnyedén…</string>
+
+    <string name="load_error">A tartalom betöltése sikertelen…\nKérem ellenőrizze internetkapcsolatát!</string>
+    <string name="load_error_short">A tartalom betöltése sikertelen…</string>
+
+    <string name="watering">Öntözés</string>
+    <string name="pruning">Metszés</string>
+    <string name="plant_image">Nővénykép</string>
+
+    <string name="share">Megosztás</string>
+    <string name="favorite">Kedvenc</string>
+
+    <string name="medicinal">Gyógynövény</string>
+    <string name="edible">Ehető</string>
+    <string name="poisonous">Mérgező</string>
+
+    <string name="hardiness_map">Klímatérkép</string>
+    <string name="plant_anatomy">Növény Anatómia</string>
+    <string name="description">Leírás</string>
+    <string name="observations">Megfigyelések</string>
+    <string name="favorites">Kedvencek</string>
+    <string name="scientific_source">Tudományos Forrás</string>
+
+    <string name="flower">Virág</string>
+    <string name="leaf">Levél</string>
+
+    <string name="year">Év</string>
+    <string name="author">Szerző</string>
+    <string name="bibliography">Bibliográfia</string>
+    <string name="synonyms">Szinonímák</string>
+
+    <string name="compare">Összehasonlítás</string>
+    <string name="logo">Logo</string>
+
+    <string name="sign_in">Bejelentkezés</string>
+    <string name="email">E-mail</string>
+    <string name="password">Jelszó</string>
+    <string name="or">VAGY</string>
+    <string name="don_t_have_an_account">Nincs még fiókod?</string>
+    <string name="create">Létrehozás</string>
+    <string name="incognito_mode">Inkognitó mód</string>
+
+    <string name="profile_image">Profilkép</string>
+    <string name="settings">Beállítások</string>
+
+    <string name="sign_out">Kijelentkezés</string>
+    <string name="sign_up">Regisztráció</string>
+    <string name="time">Idő</string>
+
+    <string name="loading_results">Találatok betöltése…</string>
+    <string name="best_match">Legjobb Egyezés</string>
+    <string name="similar_plants">Hasonló Növények</string>
+    <string name="save">Mentés</string>
+
+    <string name="username">Felhasználónév</string>
+    <string name="confirm_password">Jelszó ismétlés</string>
+
+    <string name="filters">Filters</string>
+    <string name="empty_list_error">Nincsenek a keresésnek megfelelő találatok.\nKérjük használjon általánosabb keresési kifejezést…</string>
+
+    <string name="recognize_flowers">Növények Azonosítása</string>
+    <string name="recognize_flowers_description">Ismerje fel kedvenc növényeit képek alapján. A kezdéshez kérem válasszon az alábbi lehetőségek közül.</string>
+
+    <string name="camera">Kamera</string>
+    <string name="gallery">Galéria</string>
+    <string name="help">Súgó</string>
+    <string name="about">Rólunk</string>
+    <string name="search">Keresés</string>
+    <string name="order">Rendezés</string>
+
+    <string name="background">Háttér</string>
+    <string name="recognition">Felismerés</string>
+
+    <string name="results">Találatok</string>
+    <string name="details">Részletek</string>
+    <string name="profile">Profil</string>
+
+    <string name="save_observation">Megfigyelés mentése</string>
+    <string name="save_observation_question">Szeretné menteni a megfigyelését a legjobb egyezésnek megfelelően?</string>
+
+    <string name="cancel">Mégse</string>
+    <string name="yes">Igen</string>
+    <string name="no">Nem</string>
+    <string name="ok">Rendben</string>
+
+    <string name="successfully_saved">Sikeres mentés.</string>
+    <string name="save_failed">Sikertelen mentés.</string>
+
+    <string name="enable_location">Helymeghatározás engedélyezése</string>
+    <string name="enable_location_description">Kérjük engedélyezze a helymeghatározást a mentés végrehajtásához.</string>
+
+    <string name="default_error">Hiba történt a művelet során. Kérjük ellenőrizze internetkapcsolatát!</string>
+
+    <string name="please_wait">Kérem várjon…</string>
+    <string name="grant_permissions">A folytatáshoz kérem adja meg az összes engedélyt…</string>
+
+    <string name="favorites_description">Itt jelennek meg a kedvenc növényei.</string>
+    <string name="observations_description">Itt jelennek meg az elmentett megfigyelései.</string>
+
+    <string name="invalid_input_value">Hibás beviteli érték!</string>
+    <string name="search_here">Keressen itt…</string>
+
+    <string name="no_results">Nincsenek találatok.</string>
+
+    <string name="dark_mode">Sötét téma</string>
+    <string name="language">Nyelv</string>
+    <string name="terms_of_use">Használati feltételek</string>
+
+    <string name="use_precise_mode">Precíz mód használata</string>
+    <string name="use_precies_mode_description">A beállítás engedélyezésével távoli modellt fog használni a növények pontosabb felismeréséhez.</string>
+    <string name="use_precies_mode_on">Az alkalmazás távoli modellt használ a növényfelismerés pontosságának javítására.</string>
+
+    <string name="delete_account">Fiók törlése</string>
+    <string name="delete">Törlés</string>
+
+    <string name="remove_favorite">Kedvenc törlése</string>
+    <string name="remove_favorite_question">Biztosan szeretné törölni az aktuálisan kiválasztott kedvencét?</string>
+
+    <string name="delete_observation">Megfigyelés törlése</string>
+    <string name="delete_observation_question">Biztosan szeretné törölni az aktuálisan kiválasztott megfigyelést?</string>
+
+    <string name="use_precision_mode">Mentse el megfigyeléseit precíz módban.</string>
+    <string name="failed_to_add_favorite">A kedvenc hozzáadása sikertelen.</string>
+    <string name="failed_to_remove_favorite">A kedvenc eltávolítása sikertelen.</string>
+    <string name="failed_to_remove_observation">A megfigyelés eltávolítása sikertelen.</string>
+
+    <string name="failed_to_remove_comaprison_item">Az elem eltávolítása sikertelen.</string>
+    <string name="gdpr_statement">GDPR Nyilatkozat</string>
+    <string name="privacy_policy">Adatvédelmi Nyilatkozat</string>
+    <string name="preferences">Preferenciák</string>
+
+    <string name="accept_privacy_policy">A továbblépéssel elfogadja az alkalmazás adatvédelmi nyilatkozatában leírtakat.</string>
+
+    <string name="no_order">Nincs rendezés</string>
+    <string name="common_name">Ismert név</string>
+
+    <string name="sign_out_confirm">Biztosan ki szeretne jelentkezni?</string>
+
+</resources>

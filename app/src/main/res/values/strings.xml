@@ -1,0 +1,210 @@
+<resources>
+    <string name="app_name">Flower Vision</string>
+    <string name="take_photo">Take Photo</string>
+
+    <string name="nav_item_home">Home</string>
+    <string name="nav_item_camera">Camera</string>
+    <string name="nav_item_pictures">Pictures</string>
+    <string name="nav_item_search">Search</string>
+    <string name="nav_item_profile">Profile</string>
+    <string name="nav_item_delete">Delete</string>
+    <string name="nav_item_info">Info</string>
+    <string name="nav_item_share">Share</string>
+
+    <string name="card_view_category_image_description">Category image</string>
+
+    <string name="card_view_large_family">Family</string>
+    <string name="card_view_large_genus">Genus</string>
+
+    <string name="card_view_image">Plant image</string>
+    <string name="family">Family</string>
+    <string name="genus">Genus</string>
+    <string name="status">Status</string>
+
+    <string name="card_view_medium_image_content">Plant specie image</string>
+    <string name="card_view_medium_family">Family</string>
+
+    <string name="btn_close">Close</string>
+
+    <string name="overview">Overview</string>
+    <string name="maintenance">Maintenance</string>
+    <string name="indoor_flower">Indoor</string>
+    <string name="thorny">Thorny</string>
+    <string name="invasive">Invasive</string>
+    <string name="min_dimension">Minimum dimension</string>
+    <string name="max_dimension">Maximum dimension</string>
+
+    <string name="drought_tolerant">Drought tolerant</string>
+    <string name="salt_tolerant">Salt tolerant</string>
+
+    <string name="growth_habit">Growth habit</string>
+    <string name="growth_rate">Growth rate</string>
+
+    <string name="flowering_season">Flowering season</string>
+    <string name="propagation">Propagation</string>
+
+    <string name="plant_care">Plant Care</string>
+    <string name="care_guide">Care Guide</string>
+    <string name="relatives">Relatives</string>
+
+    <string name="care_level">Care level</string>
+    <string name="sunlight">Sunlight</string>
+
+    <string name="watering_level">Watering level</string>
+    <string name="watering_period">Watering period</string>
+
+    <string name="soil_type">Soil type</string>
+    <string name="soil_ph">Soil Ph</string>
+
+    <string name="soil_nutriments_score">Soil nutriments score</string>
+    <string name="soil_salinity_score">Soil salinity score</string>
+
+    <string name="pest_susceptibility">Pest susceptibility</string>
+    <string name="attracts">Attracts</string>
+
+    <string name="pruning_month">Pruning months</string>
+    <string name="pruning_count">Pruning count</string>
+
+    <string name="capture">Capture</string>
+
+    <string name="compare_flowers">Compare Flowers</string>
+    <string name="compare_flowers_description">Compare details of your favorite flowers quickly and easily…</string>
+
+    <string name="load_error">Failed to load content…\nPlease check your internet connection!</string>
+    <string name="load_error_short">Failed to load content…</string>
+
+    <string name="watering">Watering</string>
+    <string name="pruning">Pruning</string>
+    <string name="plant_image">Plant specie image</string>
+
+    <string name="share">Share</string>
+    <string name="favorite">Favorite</string>
+
+    <string name="medicinal">Medicinal</string>
+    <string name="edible">Edible</string>
+    <string name="poisonous">Poisonous</string>
+
+    <string name="hardiness_map">Hardiness Map</string>
+    <string name="plant_anatomy">Plant Anatomy</string>
+    <string name="description">Description</string>
+    <string name="observations">Observations</string>
+    <string name="favorites">Favorites</string>
+    <string name="scientific_source">Scientific Source</string>
+
+    <string name="flower">Flower</string>
+    <string name="leaf">Leaf</string>
+
+    <string name="year">Year</string>
+    <string name="author">Author</string>
+    <string name="bibliography">Bibliography</string>
+    <string name="synonyms">Synonyms</string>
+
+    <string name="compare">Compare</string>
+    <string name="logo">Logo</string>
+
+    <string name="sign_in">Sign in</string>
+    <string name="email">E-mail</string>
+    <string name="password">Password</string>
+    <string name="or">OR</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="create">Create</string>
+    <string name="incognito_mode">Incognito Mode</string>
+
+    <string name="profile_image">Profile image</string>
+    <string name="settings">Settings</string>
+
+    <string name="sign_out">Sign out</string>
+    <string name="sign_up">Sign up</string>
+    <string name="time">Time</string>
+
+    <string name="loading_results">Loading results…</string>
+    <string name="best_match">Best Match</string>
+    <string name="similar_plants">Similar Plants</string>
+    <string name="save">Save</string>
+
+    <string name="username">Username</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <string name="filters">Filters</string>
+    <string name="empty_list_error">No items matched your search.\nPlease try using a more general term.</string>
+
+    <string name="recognize_flowers">Recognize Flowers</string>
+    <string name="recognize_flowers_description">Recognize your favourite flowers by image. To get started, please choose from the options below.</string>
+
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="help">Help</string>
+    <string name="about">About</string>
+    <string name="search">Search</string>
+    <string name="order">Order</string>
+
+    <string name="background">Background</string>
+    <string name="recognition">Recognition</string>
+
+    <string name="results">Results</string>
+    <string name="details">Details</string>
+    <string name="profile">Profile</string>
+
+    <string name="save_observation">Save observation</string>
+    <string name="save_observation_question">Would you like to save the observation according to the best match?</string>
+
+    <string name="successfully_saved">Successfully saved.</string>
+    <string name="save_failed">Save failed.</string>
+
+    <string name="enable_location">Enable location</string>
+    <string name="enable_location_description">Please enable the location services to save this observation.</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+
+    <string name="default_error">An error occurred. Please check your internet connection!</string>
+
+    <string name="please_wait">Please wait…</string>
+    <string name="grant_permissions">Please grant all permissions to continue…</string>
+
+    <string name="favorites_description">Your favorite plants appear here.</string>
+    <string name="observations_description">Your saved observations appear here.</string>
+
+    <string name="invalid_input_value">Invalid input value!</string>
+    <string name="search_here">Search here…</string>
+
+    <string name="no_results">No results available.</string>
+
+    <string name="dark_mode">Dark theme</string>
+    <string name="language">Language</string>
+    <string name="terms_of_use">Terms of use</string>
+
+    <string name="use_precise_mode">Use precise mode</string>
+    <string name="use_precies_mode_description">Enabling this setting will use a remote model to make plant recognition more accurate.</string>
+    <string name="use_precies_mode_on">The application uses a remote model to improve the accuracy of plant recognition.</string>
+
+    <string name="delete_account">Delete account</string>
+    <string name="delete">Delete</string>
+
+    <string name="remove_favorite">Remove favorite</string>
+    <string name="remove_favorite_question">Do you want to delete the selected favorite?</string>
+
+    <string name="delete_observation">Delete observation</string>
+    <string name="delete_observation_question">Do you want to delete the selected observation?</string>
+
+    <string name="use_precision_mode">Use precise mode to save observations.</string>
+    <string name="failed_to_add_favorite">Failed to add favorite.</string>
+    <string name="failed_to_remove_favorite">Failed to remove favorite.</string>
+    <string name="failed_to_remove_observation">Failed to remove observation.</string>
+
+    <string name="failed_to_remove_comaprison_item">Failed to remove comparison item.</string>
+
+    <string name="gdpr_statement">GDPR Statement</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="preferences">Preferences</string>
+
+    <string name="accept_privacy_policy">By continuing, you accept the application\'s terms of privacy policy.</string>
+
+    <string name="no_order">No order</string>
+    <string name="common_name">Common name</string>
+
+    <string name="sign_out_confirm">Are you sure you want to logging out?</string>
+
+</resources>

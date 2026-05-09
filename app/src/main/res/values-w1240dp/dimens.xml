@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fab_margin">64dp</dimen>
+    <dimen name="image_view_height">600dp</dimen>
+    <dimen name="layout_width">800dp</dimen>
+    <dimen name="layout_margin">256dp</dimen>
+    <dimen name="web_view_height">400dp</dimen>
+    <dimen name="item_image_height">200dp</dimen>
+</resources>

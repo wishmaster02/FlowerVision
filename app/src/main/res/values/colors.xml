@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue">#7B68EE</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorHighlight">#DCEDC8</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="green">#7CB342</color>
+    <color name="olive_green">#DBEE82</color>
+    <color name="sunflower_gold">#FFCF44</color>
+    <color name="graphite">#263743</color>
+    <color name="green1">#79BA38</color>
+    <color name="colorAccent">#79BA50</color>
+</resources>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/incognito_nav_graph"
+    app:startDestination="@id/camera_graph">
+
+    <navigation
+        android:id="@+id/camera_graph"
+        app:startDestination="@id/selectionFragment">
+
+        <fragment
+            android:id="@+id/selectionFragment"
+            android:name="com.example.flowervision.presentation.recognition.SelectionFragment"
+            android:label="@string/recognition"
+            tools:layout="@layout/fragment_selection">
+            <action
+                android:id="@+id/action_selectionFragment_to_recognitionFragment"
+                app:destination="@id/recognitionFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+            <action
+                android:id="@+id/action_selectionFragment_to_cameraFragment"
+                app:destination="@id/cameraFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/cameraFragment"
+            android:name="com.example.flowervision.presentation.recognition.CameraFragment"
+            android:label="@string/recognition"
+            tools:layout="@layout/fragment_camera">
+            <action
+                android:id="@+id/action_cameraFragment_to_recognitionFragment"
+                app:destination="@id/recognitionFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim"
+                app:popUpTo="@id/selectionFragment" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/recognitionFragment"
+            android:name="com.example.flowervision.presentation.recognition.RecognitionFragment"
+            android:label="@string/recognition"
+            tools:layout="@layout/fragment_recognition">
+            <argument
+                android:name="pictureUri"
+                app:argType="string"
+                app:nullable="false" />
+            <argument
+                android:name="isCapturedPicture"
+                app:argType="boolean" />
+            <action
+                android:id="@+id/action_recognitionFragment_to_flowerDetailsFragment"
+                app:destination="@id/flowerDetailsFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/flowerDetailsFragment"
+            android:name="com.example.flowervision.presentation.flower.FlowerDetailsFragment"
+            android:label="@string/details"
+            tools:layout="@layout/fragment_flower_details">
+            <argument
+                android:name="plant"
+                app:argType="com.example.flowervision.domain.Flower" />
+            <action
+                android:id="@+id/action_flowerDetailsFragment_self"
+                app:destination="@id/flowerDetailsFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        </fragment>
+
+    </navigation>
+
+    <navigation
+        android:id="@+id/search_graph"
+        app:startDestination="@id/searchFragment">
+
+        <fragment
+            android:id="@+id/searchFragment"
+            android:name="com.example.flowervision.presentation.search.SearchFragment"
+            android:label="@string/search">
+            <action
+                android:id="@+id/action_searchFragment_to_searchResultFragment"
+                app:destination="@id/searchResultFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+            <action
+                android:id="@+id/action_searchFragment_to_flowerDetailsFragment"
+                app:destination="@id/flowerDetailsFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/searchResultFragment"
+            android:name="com.example.flowervision.presentation.search.SearchResultFragment"
+            android:label="@string/results">
+            <argument
+                android:name="query"
+                app:argType="string" />
+            <action
+                android:id="@+id/action_searchResultFragment_to_flowerDetailsFragment"
+                app:destination="@id/flowerDetailsFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/flowerDetailsFragment"
+            android:name="com.example.flowervision.presentation.flower.FlowerDetailsFragment"
+            android:label="@string/details">
+            <argument
+                android:name="plant"
+                app:argType="com.example.flowervision.domain.Flower" />
+            <action
+                android:id="@+id/action_flowerDetailsFragment_self"
+                app:destination="@id/flowerDetailsFragment"
+                app:enterAnim="@anim/nav_default_enter_anim"
+                app:exitAnim="@anim/nav_default_exit_anim"
+                app:launchSingleTop="true"
+                app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+                app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        </fragment>
+
+    </navigation>
+
+</navigation>
